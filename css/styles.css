@@ -154,7 +154,7 @@ body {
 .hero {
   height: 100vh;
   min-height: 600px;
-  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=1600&auto=format');
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1616485828923-2640a1ee48b4?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
   background-size: cover;
   background-position: center 30%;
   display: flex;
@@ -332,6 +332,53 @@ body {
 
 .product-image {
   flex: 1.2;
+}
+/*fdssdfsf*/
+/* Contenedor del ícono */
+.about-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #A9B38820;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    transition: all 0.3s ease;
+}
+
+/* Efecto hover en el ícono */
+.about-card:hover .about-icon {
+    background: #5f6f52;
+    transform: scale(1.05);
+}
+
+.about-card:hover .icon-svg {
+    filter: brightness(0) invert(1); /* cambia el color a blanco */
+}
+
+/* Tamaño del SVG */
+.icon-svg {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* Para SVG inline */
+.about-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+/* Si quieres cambiar color del SVG dinámicamente */
+.about-card:hover .about-icon svg path {
+    stroke: white;
+}
+
+.logo-img {
+    height: 50px;        /* antes 50px, ahora más pequeño */
+    width: auto;
+    object-fit: contain;
 }
 
 .product-image img {
