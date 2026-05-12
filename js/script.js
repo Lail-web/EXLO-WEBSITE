@@ -198,4 +198,54 @@
     if (footerYear) {
         footerYear.innerHTML = `&copy; ${new Date().getFullYear()} EXLO S.A. – Todos los derechos reservados. Guatemala, Centroamérica.`;
     }
+    // ========== MODO OSCURO ==========
+(function() {
+    // Crear el botón si no existe (por si acaso)
+    const darkModeToggle = document.getElementById('darkModeToggle');
+    
+    // Verificar si hay una preferencia guardada en localStorage
+    const savedMode = localStorage.getItem('darkMode');
+    
+    // Si el modo oscuro estaba activado, aplicarlo
+    if (savedMode === 'enabled') {
+        document.body.classList.add('dark-mode');
+        if (darkModeToggle) {
+            darkModeToggle.innerHTML = '☀️'; // Cambiar ícono a sol
+        }
+    }
+    
+    // Función para activar/desactivar modo oscuro
+    function toggleDarkMode() {
+        document.body.classList.toggle('dark-mode');
+        
+        // Guardar preferencia en localStorage
+        if (document.body.classList.contains('dark-mode')) {
+            localStorage.setItem('darkMode', 'enabled');
+            if (darkModeToggle) {
+                darkModeToggle.innerHTML = '☀️'; // Sol (modo claro)
+            }
+        } else {
+            localStorage.setItem('darkMode', 'disabled');
+            if (darkModeToggle) {
+                darkModeToggle.innerHTML = '🌙'; // Luna (modo oscuro)
+            }
+        }
+    }
+    
+    // Agregar evento al botón
+    if (darkModeToggle) {
+        darkModeToggle.addEventListener('click', toggleDarkMode);
+    }
+    
+    // Opcional: Detectar preferencia del sistema operativo
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    if (prefersDark.matches && !savedMode) {
+        // Si el sistema está en modo oscuro y no hay preferencia guardada
+        document.body.classList.add('dark-mode');
+        if (darkModeToggle) {
+            darkModeToggle.innerHTML = '☀️';
+        }
+        localStorage.setItem('darkMode', 'enabled');
+    }
+})();
 })();

@@ -343,7 +343,7 @@ body {
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    margin: 0 auto 10px;
+    margin: 0 auto px;
     transition: all 0.3s ease;
 }
 
@@ -680,4 +680,290 @@ body {
 .reveal.active {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* ========== BOTÓN MODO OSCURO ========== */
+.dark-mode-toggle {
+    background: rgba(95, 111, 82, 0.2);
+    border: 1px solid rgba(169, 179, 136, 0.3);
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 8px 14px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    margin-right: 15px;
+}
+
+.navbar.scrolled .dark-mode-toggle {
+    background: #A9B388;
+    color: #0A400C;
+}
+
+.dark-mode-toggle:hover {
+    transform: scale(1.1);
+    background: #5f6f52;
+    color: #FEFAE0;
+}
+
+/* ========== MODO OSCURO CON PALETA ORIGINAL ========== */
+body.dark-mode {
+    background-color: #1e2a1a;  /* verde muy oscuro base */
+    color: #FEFAE0;
+}
+
+/* NAVBAR MODO OSCURO */
+body.dark-mode .navbar.scrolled {
+    background-color: #2a3a22;  /* verde oscuro de la paleta */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+body.dark-mode .navbar:not(.scrolled) .logo-text,
+body.dark-mode .navbar:not(.scrolled) .nav-link {
+    color: #FEFAE0;
+}
+
+body.dark-mode .nav-link {
+    color: #FEFAE0;
+}
+
+body.dark-mode .navbar.scrolled .nav-link {
+    color: #FEFAE0;
+}
+
+body.dark-mode .navbar.scrolled .nav-link:hover {
+    color: #B1AB86;
+}
+
+/* TARJETAS Y FONDOS - Usando colores de tu paleta */
+body.dark-mode .about-card,
+body.dark-mode .service-card,
+body.dark-mode .testimonial-card,
+body.dark-mode .mv-card,
+body.dark-mode .timeline-step {
+    background-color: #2d3d24;  /* verde más oscuro pero cálido */
+    border: 1px solid #5f6f52;
+    color: #FEFAE0;
+}
+
+body.dark-mode .about-card p,
+body.dark-mode .service-card p,
+body.dark-mode .timeline-step p,
+body.dark-mode .mv-card p {
+    color: #e8e0c8;
+}
+
+body.dark-mode .about-card h3,
+body.dark-mode .service-card h3,
+body.dark-mode .mv-card h3,
+body.dark-mode .testimonial-card h4 {
+    color: #A9B388;  /* verde claro de la paleta */
+}
+
+/* PRODUCTOS */
+body.dark-mode .product-showcase {
+    background-color: #2d3d24;
+    border: 1px solid #5f6f52;
+}
+
+body.dark-mode .product-info h3 {
+    color: #A9B388;
+}
+
+body.dark-mode .product-info p {
+    color: #FEFAE0;
+}
+
+/* SECCIÓN DE ESTADÍSTICAS */
+body.dark-mode .stats-section {
+    background: linear-gradient(135deg, #2a3a22, #1a2a12);  /* verdes de tu paleta */
+}
+
+body.dark-mode .stat-number {
+    color: #B1AB86;  /* beige de la paleta */
+}
+
+/* FOOTER */
+body.dark-mode .footer {
+    background-color: #1e2a1a;
+    border-top: 1px solid #5f6f52;
+}
+
+body.dark-mode .footer a {
+    color: #A9B388;
+}
+
+body.dark-mode .footer a:hover {
+    color: #B99470;
+}
+
+/* FORMULARIO */
+body.dark-mode .contact-wrapper {
+    background-color: #2d3d24;
+    border: 1px solid #5f6f52;
+}
+
+body.dark-mode .contact-info h3 {
+    color: #A9B388;
+}
+
+body.dark-mode .contact-form input,
+body.dark-mode .contact-form textarea {
+    background-color: #1e2a1a;
+    border: 1px solid #5f6f52;
+    color: #FEFAE0;
+}
+
+body.dark-mode .contact-form input:focus,
+body.dark-mode .contact-form textarea:focus {
+    border-color: #B99470;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(185, 148, 112, 0.3);
+}
+
+body.dark-mode .contact-form input::placeholder,
+body.dark-mode .contact-form textarea::placeholder {
+    color: #819067;
+}
+
+/* HERO SECTION */
+body.dark-mode .hero-overlay {
+    background: rgba(30, 42, 26, 0.7);  /* overlay verde oscuro */
+}
+
+body.dark-mode .hero-title {
+    color: #FEFAE0;
+}
+
+body.dark-mode .hero-title .highlight {
+    color: #B1AB86;
+}
+
+/* DIVIDER */
+body.dark-mode .divider {
+    background: #B99470;
+}
+
+/* ÍCONOS SVG en modo oscuro */
+body.dark-mode .icon-svg {
+    filter: brightness(0) invert(0.9) sepia(1) hue-rotate(30deg);
+}
+
+/* Contenedores de íconos */
+body.dark-mode .about-icon,
+body.dark-mode .service-icon {
+    background-color: #1e2a1a;
+    border: 1px solid #5f6f52;
+}
+
+/* BOTONES */
+body.dark-mode .btn-primary {
+    background: #5f6f52;
+    color: #FEFAE0;
+    border: 1px solid #A9B388;
+}
+
+body.dark-mode .btn-primary:hover {
+    background: #0A400C;
+    color: #FEFAE0;
+    transform: translateY(-3px);
+}
+
+/* HAMBURGUESA MENÚ */
+body.dark-mode .hamburger .bar {
+    background-color: #FEFAE0;
+}
+
+body.dark-mode .navbar.scrolled .hamburger .bar {
+    background-color: #FEFAE0;
+}
+
+body.dark-mode .nav-menu {
+    background-color: #2a3a22;
+}
+
+/* SECCIÓN HEADERS */
+body.dark-mode .section-header h2 {
+    color: #A9B388;
+}
+
+body.dark-mode .section-tag {
+    color: #B99470;
+}
+
+/* TÍTULOS GENERALES */
+body.dark-mode h3, 
+body.dark-mode h4 {
+    color: #FEFAE0;
+}
+
+body.dark-mode .mv-card h3 {
+    color: #A9B388;
+}
+
+/* TIMELINE */
+body.dark-mode .timeline-step {
+    background-color: #2d3d24;
+}
+
+body.dark-mode .step-number {
+    background-color: #5f6f52;
+    color: #FEFAE0;
+}
+
+/* TESTIMONIOS */
+body.dark-mode .testimonial-card .quote {
+    color: #B99470;
+}
+
+/* GALERÍA */
+body.dark-mode .gallery-item {
+    border: 2px solid #5f6f52;
+}
+
+/* REDES SOCIALES */
+body.dark-mode .social-links-footer a {
+    background-color: #1e2a1a;
+    border: 1px solid #5f6f52;
+    color: #A9B388;
+}
+
+body.dark-mode .social-links-footer a:hover {
+    background-color: #5f6f52;
+    color: #FEFAE0;
+}
+
+/* LINKS RÁPIDOS FOOTER */
+body.dark-mode .footer-links a {
+    color: #819067;
+}
+
+body.dark-mode .footer-links a:hover {
+    color: #B1AB86;
+}
+
+/* MENSAJES DE ERROR FORMULARIO */
+body.dark-mode .error-msg {
+    color: #B99470;
+}
+
+body.dark-mode .form-feedback span {
+    color: #A9B388 !important;
+}
+
+/* SCROLLBAR (opcional, para dar toque premium) */
+body.dark-mode::-webkit-scrollbar {
+    width: 10px;
+}
+
+body.dark-mode::-webkit-scrollbar-track {
+    background: #1e2a1a;
+}
+
+body.dark-mode::-webkit-scrollbar-thumb {
+    background: #5f6f52;
+    border-radius: 10px;
+}
+
+body.dark-mode::-webkit-scrollbar-thumb:hover {
+    background: #A9B388;
 }
